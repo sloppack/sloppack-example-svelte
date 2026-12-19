@@ -1,0 +1,14 @@
+{
+  "name": "sloppack-example-svelte",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./"
+  },
+  "dependencies": {
+    "vite": "8.4.4",
+    "svelte": "5.62.0",
+    "@sveltejs/vite-plugin-svelte": "7.3.3"
+  }
+}
