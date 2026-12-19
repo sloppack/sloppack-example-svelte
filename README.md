@@ -1,5 +1,7 @@
 # Demo · Orbit Club
 
+[![Download on sloppack](https://sloppack.github.io/badge.svg)](https://sloppack.github.io/apps/sloppack/sloppack-example-svelte/)
+
 A constellation of looping orbits. A small interactive svelte example in the [sloppack](https://sloppack.github.io/) art series.
 
 [Open the artwork](https://sloppack.github.io/sloppack-example-svelte/) · Move **Inclination** and save a standalone SVG print.
