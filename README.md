@@ -1,4 +1,4 @@
-# Orbit Club
+# Demo · Orbit Club
 
 A constellation of looping orbits. A small interactive svelte example in the [sloppack](https://sloppack.github.io/) art series.
 

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="web-application">
+  <id>io.github.sloppack.DemoSvelte</id>
+  <name>Demo · Orbit Club</name>
+  <metadata_license>CC0-1.0</metadata_license>
+  <developer id="io.github.sloppack"><name>sloppack</name></developer>
+  <summary>Svelte · A constellation of looping orbits</summary>
+  <summary xml:lang="de">Svelte · Ein Geflecht aus Umlaufbahnen</summary>
+  <summary xml:lang="es">Svelte · Una constelación de órbitas</summary>
+  <summary xml:lang="fr">Svelte · Une constellation d’orbites</summary>
+  <description>
+    <p>Explore this Svelte demo in your browser. Adjust the slider to change the composition, then save your own SVG print.</p>
+    <p xml:lang="de">Öffne diese Demo mit Svelte im Browser. Verändere die Komposition mit dem Schieberegler und speichere dein Bild als SVG.</p>
+    <p xml:lang="es">Abre esta demo de Svelte en tu navegador. Modifica la composición con el control deslizante y guarda tu obra en SVG.</p>
+    <p xml:lang="fr">Ouvrez cette démo Svelte dans votre navigateur. Modifiez la composition avec le curseur et enregistrez votre création au format SVG.</p>
+  </description>
+  <launchable type="url">https://sloppack.github.io/sloppack-example-svelte/</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Orbit Club · Svelte</caption>
+      <image type="source">https://raw.githubusercontent.com/sloppack/sloppack-example-svelte/f6f098440fbc66656fe897278bb7af6ae85c1548/preview.png</image>
+    </screenshot>
+  </screenshots>
+</component>
