@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Orbit Club
+Comment=Interactive Svelte art demo from sloppack
+Exec=io.github.sloppack.DemoSvelte
+Icon=io.github.sloppack.DemoSvelte
+Categories=Graphics;
+Terminal=false
